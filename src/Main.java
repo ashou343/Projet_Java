@@ -24,5 +24,9 @@ public class Main {
 
         userController.deleteUser(1L);
         userController.getAllUsers();
+
+        userController.addUser(1L, "Ashley", "ashley@email.com");
+        userController.addUser(2L, "Alex", "alex@email.com");
+
     }
 }
